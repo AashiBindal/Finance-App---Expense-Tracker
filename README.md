@@ -15,3 +15,6 @@ A simple console-based Expense Tracker built using Python.
 - Dictionaries
 - Basic Input/Output
 
+## 🎯 Objective
+
+To practice basic Python concepts through a simple real-world mini project and improve problem-solving skills.
